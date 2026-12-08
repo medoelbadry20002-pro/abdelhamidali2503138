@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>لغة CSS ولمسات الجمال</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- عنوان التقرير -->
+    <section class="hero-box">
+
+        <h1>لغة CSS ولمسات الجمال</h1>
+
+        <div class="info">
+
+            <h2>بيانات الطالب</h2>
+
+            <p><strong>اسم الطالب:</strong> عبدالحميد علي محمد محمود</p>
+
+            <p><strong>الرقم الجامعي:</strong> 2503138</p>
+
+        </div>
+
+        <button class="action-btn" onclick="welcomeMessage()">
+            اضغط للترحيب
+        </button>
+
+        <p id="message"></p>
+
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>المقدمة</h2>
+
+        <p>
+            لو كانت كل صفحات الإنترنت تبدو بالشكل البدائي نفسه لما حققت الشبكة هذا الانتشار العالمي الواسع، ولأصبحت تجربة التصفح
+            ا ومم ًلا. من هنا نشأت الحاجة الملحة إلى ابتكار لغة تقنية متخصصة ومستقلة بالكامل في إدارة الشكل والهيئة
+            ا رتيبً
+            ا بصريً
+            عبئً
+            البصرية دون أن تتدخل في المحتوى النصي أو المعماري المجرد؛ هذه اللغة هي أوراق الأنماط المتتالية (Style Cascading
+            . (Sheets - CSS
+        </p>
+
+        <p>
+            الهيكل الدلالي للمستند، بينما تتولى CSS صياغة اللمسات الجمالية، والتحكم بالألوان والخطوط والمسافات وضبط المواقع
+            الجغرافية للعناصر على الشاشة لتوفير تجربة قراءة مريحة وجذابة تلائم كل الأجهزة الذكية وشاشات الحواسب.
+        </p>
+
+        <img src="https://i.postimg.cc/SRF6jTtK/Screenshot-20261105-094947-Drive(1).jpg"
+             alt="صورة توضيحية للغة CSS"
+             width="600">
+    </section>
+
+    <section>
+        <h2>عرض الموضوع</h2>
+
+        <h3>ما هي لغة CSS؟</h3>
+
+        <p>
+            تصف مؤسسة موزيلا (MDN) لغة CSS بأنها لغة تصريحية (Declarative Language)
+            وظيفتها الأساسية التحكم بكيفية عرض المستندات المكتوبة بلغات الوسم
+            (Markup Languages) أمام المستخدم عبر الشاشات أو عند الطباعة.
+            يطبق المتصفح أنماط CSS على العناصر المحددة ليعرضها بالهيئة المطلوبة
+            عبر مطابقة كل نمط بمجموعة من الخصائص والقيم المنضبطة.
+        </p>
+
+        <h3>التسلسل التاريخي وثورة الوحدات المستقلة</h3>
+
+        <p>
+            ينسب اقتراح فكرة اللغة لأول مرة إلى المهندس النرويجي
+            <strong>هوكين فيوم لي (Håkon Wium Lie)</strong>
+            عام 1994 أثناء عمله في منظمة CERN إلى جانب مبتكر الويب تيم بيرنرز لي،
+            ثم تعاون معه المطور
+            <strong>بيرت بوس (Bert Bos)</strong>
+            ليصيغا مسودة العمل الرسمية.
+        </p>
+
+        <h3>أركان نموذج الصندوق (CSS Box Model)</h3>
+
+        <p>
+            يرى المتصفح كل عنصر في صفحة الويب كصندوق مستطيل مغلق تحكمه أربع طبقات
+            هندسية تحيط ببعضها البعض. يوضح الجدول التالي مكونات هذا النموذج الأساسي:
+        </p>
+
+        <table>
+            <tr>
+                <th>م</th>
+                <th>العنصر (Element)</th>
+                <th>الوصف الوظيفي (Description)</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td><strong>المحتوى (Content)</strong></td>
+                <td>المساحة الفعلية التي يظهر فيها النص أو الصورة أو الفيديو الداخل.</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td><strong>الحشو (Padding)</strong></td>
+                <td>المساحة الشفافة العازلة بين نص المحتوى والحدود المحيطة به.</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td><strong>الهوامش (Margin)</strong></td>
+                <td>المسافة الخارجية التي تفصل بين حدود العنصر والعناصر المجاورة له في الصفحة.</td>
+            </tr>
+        </table>
+
+        <h3>أركان التصميم المتزن والتخطيط الحديث</h3>
+
+        <p>
+            تعتمد CSS على 3 أركان رئيسية:
+            <strong>نظم الألوان</strong>،
+            <strong>التيبوغرافيا والخطوط</strong>،
+            و<strong>الفراغات والمسافات</strong>.
+        </p>
+
+    </section>
+
+    <section>
+        <h2>المراجع</h2>
+
+        <p>فيما يلي المراجع والمصادر الرسمية المعتمدة في هذا التقرير:</p>
+
+        <ul>
+            <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps" target="_blank">
+                    MDN Web Docs - CSS Basics & Glossary Guide
+                </a>
+            </li>
+
+            <li>
+                <a href="https://w3.org/Style/CSS/Overview.en.html" target="_blank">
+                    W3C Consortium - Cascading Style Sheets Overview
+                </a>
+            </li>
+        </ul>
+    </section>
+
+</body>
+</html>
